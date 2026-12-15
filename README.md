@@ -1,1 +1,0 @@
-# Investigation-based-on-open-source-intelligence
